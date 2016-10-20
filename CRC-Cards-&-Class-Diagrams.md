@@ -2,16 +2,15 @@
 
 ##CRC Cards
 
-###customer
+###1. Order
 Responsibilities:
-* xxx
-* xxx
-* xxx
+* Record table number and customer name.
+* Record customer inputs.
+* Calculate total cost.
 
 Collaborators:
-* xxx
-* xxx
-* xxx
+* Customer
+* Menu Item
 
 ###admin
 Responsibilities:
