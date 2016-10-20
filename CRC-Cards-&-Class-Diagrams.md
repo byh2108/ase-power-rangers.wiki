@@ -3,56 +3,56 @@
 ##CRC Cards
 
 ###customer
-Attributes:
+Responsibilities:
 * xxx
 * xxx
 * xxx
 
-Operations:
+Collaborators:
 * xxx
 * xxx
 * xxx
 
 ###admin
-Attributes:
+Responsibilities:
 * xxx
 * xxx
 * xxx
 
-Operations:
+Collaborators:
 * xxx
 * xxx
 * xxx
 
 ###menuItem
-Attributes:
+Responsibilities:
 * xxx
 * xxx
 * xxx
 
-Operations:
+Collaborators:
 * xxx
 * xxx
 * xxx
 
 ###reviewOrder
-Attributes:
+Responsibilities:
 * xxx
 * xxx
 * xxx
 
-Operations:
+Collaborators:
 * xxx
 * xxx
 * xxx
 
 ###paymentInfo
-Attributes:
+Responsibilities:
 * xxx
 * xxx
 * xxx
 
-Operations:
+Collaborators:
 * xxx
 * xxx
 * xxx
