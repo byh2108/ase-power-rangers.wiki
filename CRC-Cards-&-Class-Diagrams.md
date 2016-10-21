@@ -1,5 +1,7 @@
 #Architecture & Planning Team Assignment
 
+[Trello Board](https://trello.com/b/EwFScP9o/team-assignment-1)
+
 ##CRC Cards
 
 ###1. Order
@@ -32,3 +34,5 @@ Collaborators:
 
 
 ##Class Diagrams
+
+[Link to Diagram](https://wireframe.cc/hFo0LX)
