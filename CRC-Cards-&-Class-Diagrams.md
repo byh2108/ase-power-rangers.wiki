@@ -7,53 +7,28 @@ Responsibilities:
 * Record table number and customer name.
 * Record customer inputs.
 * Calculate total cost.
+* Confirm or discard.
 
 Collaborators:
 * Customer
-* Menu Item
 
-###admin
+###Customer
 Responsibilities:
-* xxx
-* xxx
-* xxx
+* Enter name and table number.
+* Browse through menu items.
+* Select a menu item with a specified quantity.
+* Review an order and total cost.
+* Place an order.
+
+Collaborators:
+* Order
+
+###Admin
+Responsibilities:
+* Edit a menu item.
 
 Collaborators:
 * xxx
-* xxx
-* xxx
 
-###menuItem
-Responsibilities:
-* xxx
-* xxx
-* xxx
-
-Collaborators:
-* xxx
-* xxx
-* xxx
-
-###reviewOrder
-Responsibilities:
-* xxx
-* xxx
-* xxx
-
-Collaborators:
-* xxx
-* xxx
-* xxx
-
-###paymentInfo
-Responsibilities:
-* xxx
-* xxx
-* xxx
-
-Collaborators:
-* xxx
-* xxx
-* xxx
 
 ##Class Diagrams
