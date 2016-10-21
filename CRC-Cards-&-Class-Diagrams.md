@@ -35,4 +35,4 @@ Collaborators:
 
 ##Class Diagrams
 
-[Link to Diagram](https://wireframe.cc/hFo0LX)
+[Link to Diagram](https://wireframe.cc/zlzcTi)
