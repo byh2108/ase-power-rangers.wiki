@@ -1,3 +1,11 @@
+## What we demo'd
+
+Our demo consisted of two parts.
+
+1. On the customer side, the user is able to view all menu items, their prices, and associated images. The user is then able to select quantities for each item. Finally, the user can press "Submit" and view an order summary with a sum total.
+
+2. On the restaurant owner side, the user can log into the system as an admin using a username and password. The user can view and edit all menu items (name, price, image), as well as add/delete items. The user can also view all customers and their order records.
+
 ## Issues from the demo
 
 1. We only completed two out of the four user stories that we defined in our initial assignment.
