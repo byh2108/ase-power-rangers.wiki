@@ -17,3 +17,5 @@ Our demo consisted of two parts.
 4. Currently, waiters are not able to track an order's status (e.g. "preparing", "served", etc.)
 
 5. We currently have a single master admin view (restaurant owner), and we may want to consider creating a more limited admin view for waiters (e.g., able to view and change order statuses, but not able to add/edit menu items).
+
+6. We currently aren't handling the exception where the user leaves the "Name" field blank. We want to prevent the user from doing this in future versions.
