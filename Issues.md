@@ -6,6 +6,53 @@ Our demo consisted of two parts.
 
 2. On the restaurant owner side, the user can log into the system as an admin using a username and password. The user can view and edit all menu items (name, price, image), as well as add/delete items. The user can also view all customers and their order records.
 
+## Test Cases
+
+###Test Case 1
+
+Input: Empty string for the “Name” field
+
+Expected Output: Proceed to the submit view with name is empty
+
+Actual Output: Same as expected output
+
+
+###Test Case 2
+
+Input: random letter into the quantity field
+
+Expected Output: The web will not proceed and show an error message to the user that need to type in number
+
+Actual Output: Same as expected output
+
+
+###Test Case 3
+
+Input: All quantities are “0”
+
+Expected Output: Total sum of $0
+
+Actual Output: Same as expected output
+
+
+###Test Case 4
+
+Input: All quantities set to 999999999 
+
+Expected Output: The web will not proceed and show an error message to the user that the maximum quality is 99
+
+Actual Output: Same as expected output
+
+
+###Test Case 5
+
+Input: All quantities set to 99
+
+Expected Output: Total sum is 2722.5
+
+Actual Output: Same as expected output
+
+
 ## Issues from the demo
 
 1. We only completed two out of the four user stories that we defined in our initial assignment.
