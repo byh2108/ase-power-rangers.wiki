@@ -1,1 +1,1 @@
-xxx
+The main operation is the total_price() function in models.py. This is the function that calculates the total price of a given order.
