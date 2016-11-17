@@ -1,4 +1,6 @@
-The main operation is the total_price() function in models.py. This is the function that calculates the total price of a given order.
+The main operation is the total_price() function in /toy_system/choose/models.py. This is the function that calculates the total price of a given customer's order. The equivalence partitions essentially consist of testing positive, zero, negative, integer, and non-integer quantities, as well as negative prices.
+
+Valid inputs are considered to be non-negative integer quantities and non-negative float prices.
 
 Invalid inputs have an expected output of -1.
 
