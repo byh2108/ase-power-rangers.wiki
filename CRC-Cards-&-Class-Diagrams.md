@@ -14,7 +14,7 @@ Responsibilities:
 Collaborators:
 * Customer
 
-###Customer
+###2. Customer
 Responsibilities:
 * Enter name and table number.
 * Browse through menu items.
@@ -25,7 +25,7 @@ Responsibilities:
 Collaborators:
 * Order
 
-###Admin
+###3. Admin
 Responsibilities:
 * Edit a menu item.
 
