@@ -1,8 +1,8 @@
 ## Code Inspection A
 
-## Reader: Brandon Huang
+#### Reader: Brandon Huang
 
-## Recorder: Edwin Chan
+#### Recorder: Edwin Chan
 
 #### Overview:
 Code inspection of the implementation of adding Youtube video embeds and customer comments.
@@ -16,9 +16,9 @@ Code inspection of the implementation of adding Youtube video embeds and custome
 
 ## Code Inspection B
 
-## Reader: Kuo Zhang
+#### Reader: Kuo Zhang
 
-## Recorder: Brandon Huang
+#### Recorder: Brandon Huang
 
 #### Overview:
 Code inspection for the implementation of customer reviews, which involves models.py, detail.html, result.html, and views.py.
