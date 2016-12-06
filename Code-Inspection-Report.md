@@ -27,9 +27,11 @@ Code inspection for the implementation of customer reviews, which involves model
 models.py
 * Under the admin view, all Review objects have the same name, and there’s no way to differentiate between them without clicking into each individually.
 * Thus we should create a method that generates a name for the customer review based on the customer’s name and the review date/time. This is to make the review more readable to the admin.
+
 detail.html
 * Format the reviews so that it’s in a table (to make it easier to read)
 * We don’t want to list all the reviews if there are too many to read, so maybe it’s a good idea to just choose the most recent ones to display.
+
 result.html
 * Make it so that the customer can’t submit multiple reviews for the same item. We should disable the text field once the user submits and hide the “Submit” button.
 * We should also make it so that the customer can’t reset the order summary page by refreshing, so we want the page to have “memory.”
