@@ -1,7 +1,6 @@
 ## Code Inspection A
 
 #### Reader: Brandon Huang
-
 #### Recorder: Edwin Chan
 
 #### Overview:
@@ -17,7 +16,6 @@ Code inspection of the implementation of adding Youtube video embeds and custome
 ## Code Inspection B
 
 #### Reader: Kuo Zhang
-
 #### Recorder: Brandon Huang
 
 #### Overview:
