@@ -5,6 +5,9 @@
 
 #### Overview:
 Code inspection of the implementation of adding Youtube video embeds and customer comments.
+* models.py
+* detail.html
+* index.html
 
 #### Potential Bugs & Things to Fix:
 * It is hard for the admin to add video, as the system only allow for embed URL. 
@@ -20,6 +23,9 @@ Code inspection of the implementation of adding Youtube video embeds and custome
 
 #### Overview:
 Code inspection for the implementation of customer reviews, which involves models.py, detail.html, result.html, and views.py.
+* models.py
+* detail.html
+* result.html
 
 #### Potential Bugs & Things to Fix:
 models.py
