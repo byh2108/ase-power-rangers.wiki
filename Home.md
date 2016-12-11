@@ -1,3 +1,9 @@
+##[Coverage Issues](https://github.com/byh2108/ase-power-rangers/wiki/Coverage-Issues)
+
+##[Full System Tests](https://github.com/byh2108/ase-power-rangers/wiki/Full-System-Tests)
+
+##[5 Min Demo Script](https://github.com/byh2108/ase-power-rangers/wiki/5-Min-Demo-Script)
+
 ##[Black-Box Testing](https://github.com/byh2108/ase-power-rangers/wiki/Black-Box-Testing)
 
 ##[CRC Cards & Class Diagrams](https://github.com/byh2108/ase-power-rangers/wiki/CRC-Cards-&-Class-Diagrams)
