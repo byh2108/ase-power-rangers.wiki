@@ -3,24 +3,31 @@
 * Scroll through all the menu items
 * Click on each item to view pictures of the item
 * Click the up/down arrows to select quantities for each item
+
 “As a restaurant customer, I want to be able to review my order and see how much it will cost in total so that I can then go ahead and submit my order.”
 * Before pressing “Submit,” check that the total price shown at the bottom is correct.
+
 “As a customer, I want to be able to write a note/comment before submitting my order to indicate any dietary restrictions.”
 * Before pressing “Submit,” type any dietary restrictions into the comment box right above.
 “As a customer, I want to be able to watch a video about each item.”
 * Click on a menu item to display a Youtube video about that item
 * Click on the Youtube video to play it
+
 “As a customer, I want to be able to read the reviews of other customers for each item.”
 * Click on a menu item to display the most recent customer reviews at the bottom of the page
+
 “As a customer, I want to be able to write a review for each item I ordered after submitting.”
 * After pressing “Submit,” look over the order summary
 * Next to each ordered item, write a review in the provided textbox
 * For each, click “Submit” to submit the review
+
 “As a restaurant waiter, I want to be able to view all the outstanding customer orders and their statuses so that I can coordinate with the chefs in the kitchen.”
 * Go to http://127.0.0.1:8000/admin
 * Click on “Order records” to view all order records
+
 “As a restaurant waiter, I want to be able to keep track of whether or not a customer’s order item has been served.”
 * Click on an order record to see its status (“served” or not)
+
 “As a restaurant waiter, I want to be able to update the menu item include photos and videos.”
 * Click on menu item to add or delete an item
 * Click on menu images to update photos
